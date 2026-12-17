@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다</title>
+ <meta name="description" content="히터 방식별 전기요금은 소비전력과 사용시간으로 계산합니다. 누진 구간별 청구 증가분과 후기 표본을 정리합니다.">
+ <meta name="keywords" content="방문 전 준비 목록, 서울 여행, 보조 배터리, 케이블, 이동 준비">
+ <link rel="canonical" href="https://ilsang-log.shop/posts/히터-전기요금.html">
+ 
+ <!-- 필수 메타 태그 -->
+
+ <!-- Open Graph -->
+ <meta property="og:type" content="website">
+ <meta property="og:title" content="히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다">
+ <meta property="og:description" content="히터 방식별 전기요금은 소비전력과 사용시간으로 계산합니다. 누진 구간별 청구 증가분과 후기 표본을 정리합니다.">
+ <meta property="og:url" content="https://ilsang-log.shop/posts/히터-전기요금.html">
+ <meta property="og:image" content="https://ilsang-log.shop/og-image.png">
+
+ <!-- Twitter Card -->
+ <meta name="twitter:card" content="summary">
+ <meta name="twitter:title" content="여행을 위한 보조 배터리 준비 방법">
+ <meta name="twitter:description" content="서울 방문 전 보조 배터리와 케이블을 챙기고, 출발 전 잔량·이동 중 충전·가방 속 보관 순서를 정리하는 준비물 칼럼.">
+
+ <style>
+ /* CSS Reset & Variables */
+ :root {
+ --primary: #15140f;
+ --secondary: #e8e6e1;
+ --accent: #2f6f52;
+ --font-family: ui-sans-serif, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+ --font-mono: 'Courier New', Courier, monospace;
+ --border-radius: 8px;
+ --box-shadow: 0 1px 3px rgba(0,0,0,0.01), 0 1px 2px rgba(0,0,0,0.005);
+ --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+ }
+
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+
+ body {
+ background-color: var(--primary);
+ color: var(--secondary);
+ font-family: var(--font-family);
+ line-height: 1.6;
+ overflow-x: hidden;
+ letter-spacing: -0.02em;
+ }
+
+ /* Glassmorphism Common Style */
+ .n-hero-o562 {
+ background: rgba(232, 230, 225, 0.03);
+ backdrop-filter: blur(12px);
+ -webkit-backdrop-filter: blur(12px);
+ border: 1px solid rgba(232, 230, 225, 0.08);
+ border-radius: var(--border-radius);
+ }
+
+ /* Navigation Style */
+ .t-ico-intz-container {
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ z-index: 1000;
+ padding: 16px 24px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ transition: var(--transition);
+ }
+
+ .t-hero-8sip {
+ font-family: var(--font-mono);
+ font-weight: 700;
+ font-size: 1.1rem;
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ color: var(--secondary);
+ text-decoration: none;
+ }
+
+ .t-hero-8sip span {
+ color: var(--accent);
+ }
+
+ /* Hamburger Menu Trigger */
+ .q-btn-upbm-btn {
+ display: none;
+ }
+
+ .q-btn-upbm-icon {
+ cursor: pointer;
+ padding: 8px;
+ z-index: 1002;
+ position: relative;
+ }
+
+ .q-btn-upbm-icon-line {
+ display: block;
+ width: 24px;
+ height: 1px;
+ background: var(--secondary);
+ margin: 6px 0;
+ transition: var(--transition);
+ }
+
+ /* Overlay Menu */
+ .t-ico-intz-overlay {
+ position: fixed;
+ top: 0;
+ right: -100%;
+ width: 100%;
+ height: 100vh;
+ background: var(--primary);
+ z-index: 1001;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ transition: var(--transition);
+ }
+
+ .q-btn-upbm-btn:checked ~ .t-ico-intz-overlay {
+ right: 0;
+ }
+
+ .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(1) {
+ transform: translateY(7px) rotate(45deg);
+ }
+
+ .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(2) {
+ opacity: 0;
+ }
+
+ .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(3) {
+ transform: translateY(-7px) rotate(-45deg);
+ }
+
+ .t-ico-intz-links {
+ list-style: none;
+ text-align: center;
+ }
+
+ .t-ico-intz-links li {
+ margin: 24px 0;
+ }
+
+ .t-ico-intz-links a {
+ font-size: 1.8rem;
+ color: var(--secondary);
+ text-decoration: none;
+ font-weight: 300;
+ transition: var(--transition);
+ letter-spacing: 0.05em;
+ }
+
+ .t-ico-intz-links a:hover {
+ color: var(--accent);
+ padding-left: 8px;
+ }
+
+ /* Full Screen Hero Section */
+ .x-btn-75zw {
+ min-height: 100vh;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: flex-start;
+ padding: 120px 10%;
+ position: relative;
+ border-bottom: 1px solid rgba(232, 230, 225, 0.1);
+ }
+
+ .x-btn-75zw-meta {
+ font-family: var(--font-mono);
+ font-size: 0.9rem;
+ color: var(--accent);
+ margin-bottom: 24px;
+ letter-spacing: 0.15em;
+ text-transform: uppercase;
+ }
+
+ .x-btn-75zw-title-container {
+ transform: rotate(-1deg);
+ margin-bottom: 32px;
+ display: inline-block;
+ }
+
+ .x-btn-75zw-title {
+ font-size: clamp(2.5rem, 6vw, 4.5rem);
+ font-weight: 800;
+ line-height: 1.1;
+ color: var(--secondary);
+ position: relative;
+ }
+
+ .x-btn-75zw-underline {
+ width: 100%;
+ height: 4px;
+ background: transparent;
+ border-bottom: 3px dashed var(--accent);
+ margin-top: 12px;
+ transform: rotate(0.5deg);
+ }
+
+ .x-btn-75zw-description {
+ font-size: clamp(1.1rem, 2vw, 1.4rem);
+ max-width: 680px;
+ color: rgba(232, 230, 225, 0.7);
+ font-weight: 300;
+ margin-bottom: 40px;
+ }
+
+ /* Main Layout Grid */
+ .x-box-jiet-content {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 120px 24px;
+ }
+
+ /* Asymmetric Layout Rows & Content Blocks */
+ .k-body-711s-intro {
+ margin-bottom: 80px;
+ max-width: 800px;
+ }
+
+ .k-body-711s-intro h2 {
+ font-size: 2rem;
+ margin-bottom: 24px;
+ color: var(--secondary);
+ font-weight: 700;
+ }
+
+ .k-body-711s-intro p {
+ font-size: 1.1rem;
+ color: rgba(232, 230, 225, 0.8);
+ margin-bottom: 16px;
+ }
+
+ /* Handcrafted Imperfect Grid & Rows */
+ .q-nav-qcej-row {
+ display: flex;
+ flex-direction: column;
+ gap: 40px;
+ margin-bottom: 120px;
+ }
+
+ .x-hero-c5j3-card {
+ padding: 40px;
+ transition: var(--transition);
+ position: relative;
+ }
+
+ /* Asymmetric padding adjustments to make it feel human-made */
+ .x-hero-c5j3-card:nth-child(odd) {
+ margin-right: 10%;
+ border-left: 3px solid var(--accent);
+ }
+
+ .x-hero-c5j3-card:nth-child(even) {
+ margin-left: 10%;
+ border-right: 3px solid var(--accent);
+ }
+
+ .r-body-is15-num {
+ font-family: var(--font-mono);
+ font-size: 1.2rem;
+ color: var(--accent);
+ margin-bottom: 16px;
+ display: block;
+ }
+
+ .r-body-is15-title {
+ font-size: 1.6rem;
+ margin-bottom: 20px;
+ color: var(--secondary);
+ font-weight: 600;
+ }
+
+ .r-body-is15-body {
+ font-size: 1.05rem;
+ color: rgba(232, 230, 225, 0.85);
+ margin-bottom: 24px;
+ }
+
+ .r-body-is15-body p {
+ margin-bottom: 16px;
+ }
+
+ .r-body-is15-body p:last-child {
+ margin-bottom: 0;
+ }
+
+ .v-top-pdby-quote {
+ background: rgba(47, 111, 82, 0.1);
+ border-left: 2px solid var(--accent);
+ padding: 16px 24px;
+ margin: 24px 0;
+ font-style: italic;
+ color: var(--secondary);
+ }
+
+ /* Action/Status List */
+ .x-wrap-mcis {
+ list-style: none;
+ margin-top: 20px;
+ }
+
+ .x-wrap-mcis li {
+ position: relative;
+ padding-left: 28px;
+ margin-bottom: 12px;
+ font-size: 0.95rem;
+ color: rgba(232, 230, 225, 0.9);
+ }
+
+ .x-wrap-mcis li::before {
+ content: "[ ]";
+ font-family: var(--font-mono);
+ position: absolute;
+ left: 0;
+ color: var(--accent);
+ }
+
+ /* Callout Box - Reassurance for first timers */
+ .v-btn-0u5q-box {
+ border: 1px dashed var(--accent);
+ padding: 32px;
+ margin-top: 40px;
+ border-radius: var(--border-radius);
+ position: relative;
+ }
+
+ .v-btn-0u5q-box::before {
+ content: "NOTICE";
+ position: absolute;
+ top: -12px;
+ left: 24px;
+ background: var(--primary);
+ padding: 0 12px;
+ font-family: var(--font-mono);
+ font-size: 0.8rem;
+ color: var(--accent);
+ letter-spacing: 0.1em;
+ }
+
+ /* Search & Filter widget mockup for Blog main */
+ .q-txt-gqxu-section {
+ display: grid;
+ grid-template-columns: 1fr 2fr;
+ gap: 40px;
+ margin-bottom: 120px;
+ border-top: 1px dashed rgba(232, 230, 225, 0.2);
+ padding-top: 80px;
+ }
+
+ .q-txt-gqxu-sidebar {
+ display: flex;
+ flex-direction: column;
+ gap: 32px;
+ }
+
+ .q-nav-s5us-box {
+ position: relative;
+ }
+
+ .q-nav-s5us-input {
+ width: 100%;
+ background: rgba(232, 230, 225, 0.05);
+ border: 1px solid rgba(232, 230, 225, 0.1);
+ padding: 16px 20px;
+ color: var(--secondary);
+ border-radius: var(--border-radius);
+ font-family: var(--font-family);
+ outline: none;
+ transition: var(--transition);
+ }
+
+ .q-nav-s5us-input:focus {
+ border-color: var(--accent);
+ background: rgba(232, 230, 225, 0.08);
+ }
+
+ .m-ico-wpu2-list {
+ list-style: none;
+ }
+
+ .m-ico-wpu2-list li {
+ margin-bottom: 12px;
+ }
+
+ .m-ico-wpu2-list a {
+ color: rgba(232, 230, 225, 0.6);
+ text-decoration: none;
+ font-family: var(--font-mono);
+ font-size: 0.9rem;
+ transition: var(--transition);
+ display: flex;
+ justify-content: space-between;
+ }
+
+ .m-ico-wpu2-list a:hover {
+ color: var(--secondary);
+ }
+
+ /* FAQ Section */
+ .x-side-yfhw-section {
+ border-top: 1px dashed rgba(232, 230, 225, 0.2);
+ padding-top: 80px;
+ margin-bottom: 120px;
+ }
+
+ .x-side-yfhw-title {
+ font-size: 2rem;
+ margin-bottom: 48px;
+ text-align: center;
+ }
+
+ .x-side-yfhw-grid {
+ display: grid;
+ grid-template-columns: 1fr;
+ gap: 24px;
+ }
+
+ .x-side-yfhw-item {
+ padding: 32px;
+ }
+
+ .x-side-yfhw-question {
+ font-size: 1.2rem;
+ font-weight: 600;
+ color: var(--secondary);
+ margin-bottom: 16px;
+ display: flex;
+ align-items: flex-start;
+ gap: 12px;
+ }
+
+ .x-side-yfhw-question::before {
+ content: "Q.";
+ color: var(--accent);
+ font-family: var(--font-mono);
+ font-weight: 700;
+ }
+
+ .x-side-yfhw-answer {
+ color: rgba(232, 230, 225, 0.75);
+ font-size: 1rem;
+ line-height: 1.6;
+ padding-left: 28px;
+ }
+
+ /* Author Block Style */
+ .n-txt-83b4-block {
+ border-top: 1px solid rgba(232, 230, 225, 0.1);
+ padding: 60px 0;
+ margin-top: 80px;
+ display: flex;
+ align-items: center;
+ gap: 32px;
+ }
+
+ .n-txt-83b4-avatar {
+ width: 80px;
+ height: 80px;
+ background: var(--accent);
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-family: var(--font-mono);
+ font-size: 1.8rem;
+ color: var(--secondary);
+ font-weight: bold;
+ }
+
+ .n-txt-83b4-info h4 {
+ font-size: 1.1rem;
+ margin-bottom: 8px;
+ color: var(--secondary);
+ }
+
+ .n-txt-83b4-info p {
+ font-size: 0.95rem;
+ color: rgba(232, 230, 225, 0.6);
+ line-height: 1.5;
+ }
+
+ /* Footer */
+ .x-body-acm3 {
+ border-top: 1px solid rgba(232, 230, 225, 0.08);
+ padding: 40px 24px;
+ text-align: center;
+ font-family: var(--font-mono);
+ font-size: 0.8rem;
+ color: rgba(232, 230, 225, 0.4);
+ letter-spacing: 0.05em;
+ }
+
+ /* Responsive Design */
+ @media (max-width: 768px) {
+ .x-btn-75zw {
+ padding: 100px 20px 60px 20px;
+ min-height: auto;
+ }
+
+ .x-btn-75zw-title {
+ font-size: 2rem;
+ }
+
+ .x-box-jiet-content {
+ padding: 60px 20px;
+ }
+
+ .x-hero-c5j3-card:nth-child(odd),
+ .x-hero-c5j3-card:nth-child(even) {
+ margin-left: 0;
+ margin-right: 0;
+ padding: 24px;
+ }
+
+ .q-txt-gqxu-section {
+ grid-template-columns: 1fr;
+ gap: 48px;
+ padding-top: 60px;
+ }
+
+ .n-txt-83b4-block {
+ flex-direction: column;
+ text-align: center;
+ gap: 20px;
+ }
+ }
+ </style>
+
+ <!-- Structured Data -->
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://ilsang-log.shop/#webpage",
+  "url": "https://ilsang-log.shop/",
+  "name": "여행을 위한 보조 배터리 준비 방법",
+  "description": "서울 방문 전 보조 배터리와 케이블을 챙기고, 출발 전 잔량·이동 중 충전·가방 속 보관 순서를 정리하는 준비물 칼럼.",
+  "inLanguage": "ko"
+}
+</script>
+<style data-bpaas-reader-menu="true">
+#reader-menu-toggle{border:0;background:transparent;color:inherit;font:inherit}
+#essential-rules,#checklist-section,#packing-section{scroll-margin-top:120px}
+</style>
+<style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style></head>
+<body>
+
+ <!-- CSS-only Hamburger & Fixed Nav Bar -->
+ <nav class="t-ico-intz-container n-hero-o562" role="navigation" aria-label="메인 네비게이션">
+ <a href="/" class="t-hero-8sip">ILSANG<span>.LOG</span></a>
+ 
+ <input type="checkbox" id="menu-toggle" class="q-btn-upbm-btn">
+ <button type="button" id="reader-menu-toggle" class="q-btn-upbm-icon" aria-label="메뉴 열기" aria-expanded="false" aria-controls="reader-menu-panel">
+ <span class="q-btn-upbm-icon-line"></span>
+ <span class="q-btn-upbm-icon-line"></span>
+ <span class="q-btn-upbm-icon-line"></span>
+ </button>
+
+ <div class="t-ico-intz-overlay" id="reader-menu-panel" inert aria-hidden="true">
+ <ul class="t-ico-intz-links">
+ <li><a href="/">HOME</a></li>
+ <li><a href="#essential-rules">준비 요령</a></li>
+ <li><a href="#checklist-section">충전 습관</a></li>
+ <li><a href="#packing-section">보관과 동선</a></li>
+ </ul>
+ </div>
+ </nav>
+
+ <!-- Full Screen Hero / Masthead Section -->
+ <header class="x-btn-75zw" role="banner">
+ <div class="x-btn-75zw-meta">PREPARATION ARCHIVE</div>
+ <div class="x-btn-75zw-title-container">
+ 
+ <div class="x-btn-75zw-underline"></div>
+ </div>
+ <p class="x-btn-75zw-description">
+ 길을 찾고 약속을 확인하는 휴대폰부터 준비하자. 용량 숫자만 보는 대신 케이블 규격, 출발 전 잔량, 이동 중 꺼내기 쉬운 보관 위치를 함께 챙기는 이야기다.
+ </p>
+ </header>
+
+ <!-- Main Content Area -->
+ <main>
+      <h2 id="essential-rules">짐에 넣기 전에 확인할 준비 요령</h2>
+      <div class="content">
+        <p>서울 여행 계획을 세우며 맛집이나 숙소 예약에는 공을 들이지만 정작 이동 중 마주할 방전 사태는 간과하는 이들이 많다. 서울은 지하철 노선도가 복잡하고 스마트폰 지도가 없으면 길을 잃기 십상인 환경이다. 대중교통 앱을 수시로 확인하고 결제까지 휴대폰으로 해결해야 하는 상황에서 배터리 소모 속도는 평소보다 훨씬 빠르다. 카페마다 콘센트가 넉넉할 것이라는 안일한 생각은 버려야 한다. 사람이 몰리는 곳은 충전기 자리를 찾기보다 대기줄에 서는 시간이 더 길다.</p>
+        <p>보조 배터리는 제품에 표시된 용량과 무게를 함께 보고 준비하는 편이 실용적이다. 너무 무거운 제품은 오히려 짐이 될 뿐이다. 내 휴대폰을 얼마나 충전할 수 있는지는 제품 설명과 사용하는 기기 조건을 함께 확인하자. 케이블은 가방 안에서 엉키지 않도록 짧은 길이를 권장한다. 단자 규격이 기기와 맞는지 사전에 반드시 확인할 것. 최근에는 대여 서비스를 제공하는 곳도 많지만 이를 찾기 위해 또 시간을 낭비할 필요는 없다. 개인용을 챙기는 것이 가장 효율적인 시간 관리다.</p>
+        <h2 id="checklist-section">출발 전 잔량과 이동 중 충전 습관</h2>
+        <p>충전 습관도 점검해야 한다. 이동하는 틈틈이 배터리를 연결하는 것이 중요하다. 십 퍼센트까지 떨어질 때까지 기다리다가는 정작 급한 순간에 기기가 꺼지는 낭패를 본다. 보조 배터리 역시 전날 밤 미리 완충해두는 것을 잊지 마라. 기기만 챙기고 정작 배터리는 충전하지 않아 빈 껍데기를 들고 다니는 사례를 수없이 목격했다. 보조 배터리 잔량 확인은 출발 전 체크리스트 최상단에 배치해야 한다.</p>
+        <h2 id="packing-section">가방 속 보관과 꺼내는 동선</h2>
+        <p>충전기 본체와 케이블은 분리해서 보관하는 것이 좋다. 선이 꺾이면 단선 위험이 크고 가방 안에서 부피를 많이 차지한다. 파우치 하나에 정갈하게 정리해두면 필요할 때 즉각 꺼낼 수 있다. 보조 배터리는 가방의 가장 꺼내기 쉬운 칸에 배치하라. 보안 검색대나 이동 중 급하게 꺼내야 하는 상황에서 가방을 다 뒤지는 행동은 에너지만 소비한다. 단순한 준비물 하나가 서울에서의 하루 일정을 매끄럽게 만드는 핵심 열쇠임을 명심하라. 사소한 준비 부족이 큰 불편을 만든다.</p>
+      </div>
+        <nav class="post-pager" aria-label="글 이동">
+      <a class="post-pager__index" href="../posts.html">글 목록</a>
+      <a class="post-pager__next" href="field_note-003-17lywh1.html">문서 보관소의 텅 빈 페이지 사이에서 찾아낸 3가지 그림자 →</a>
+    </nav>
+    </main>
+
+ <!-- DOM Noise Type B: Redundant Semantic Tags & Comments -->
+ <!-- h7f2a1 -->
+ <aside class="note-e3b9" style="display:none;"></aside>
+ 
+ <!-- z9k4m1 -->
+
+ <!-- Footer -->
+ 
+<section class="x75x8ns" aria-label="최신 글 피드" style="padding:60px 20px;border-top:1px solid rgba(128,128,128,.18);border-bottom:1px solid rgba(128,128,128,.18)">
+ <div style="max-width:1100px;margin:0 auto">
+ <h3 style="font-size:1.5rem;font-weight:800;color:inherit;text-align:center;margin-bottom:32px;letter-spacing:-0.025em">최신 관련 포스트</h3>
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+ 
+ <article data-rpc="1" class="x75x8nc" style="background:transparent;border-radius:12px;padding:24px;border:1px solid rgba(128,128,128,.2);transition:transform 0.3s ease;display:flex;flex-direction:column;justify-content:space-between;min-height:220px" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='none'">
+<h1>히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다</h1>
+<p>이 글에는 쿠팡파트너스 활동의 일환으로 수수료를 제공받을 수 있는 제휴 링크가 포함돼 있습니다.</p>
+<p>히터 종류보다 전기요금을 정하는 건 소비전력과 사용시간입니다. PTC든 컨벡션이든 2,000W를 같은 시간 켜면 요금은 같습니다. 방식 차이는 데우는 속도와 소음, 난방 범위에서 갈립니다.</p>
+<h2>전기요금 계산 (2,000W, 하루 3시간, 30일 = 180kWh)</h2>
+<table><tr><th>평소 사용량 구간</th><th>청구 증가분 (추정)</th></tr>
+<tr><td>200kWh 이하 구간</td><td>약 41,800원 (2026-12-18 확인)</td></tr>
+<tr><td>201~400kWh 구간</td><td>약 58,000원 (2026-12-18 확인)</td></tr>
+<tr><td>400kWh 초과 구간</td><td>약 71,600원 (2026-12-18 확인)</td></tr></table>
+<p>주택용 저압 전력량요금 120.0/214.6/307.3원/kWh 기준 자체 계산 (2026-12-18 확인)이며, 기본요금·부가세·기후환경요금에 따라 실제 청구는 달라집니다.</p>
+<h2>후기 표본에서 본 방식별 약점</h2>
+<p>2026-12-18 집계한 쿠팡 낮은 평점 후기 20개 표본에서 홈플래닛 PTC 타워는 소음 10건, 난방 범위 좁음 7건, 전기요금 불만 6건이었고, 컨벡션 히터는 난방 약함·예열 느림 10건, 전기요금 불만 6건이었습니다.</p>
+<ul>
+<li><a href="https://link.coupang.com/a/jy0QHbcOmy" rel="sponsored nofollow">홈플래닛 PTC 타워 온풍기</a> 36,990원 (2026-12-18 확인) — 빠르게 데우지만 소음이 큽니다.</li>
+<li><a href="https://link.coupang.com/a/jy0RCzUznw" rel="sponsored nofollow">홈플래닛 컨벡션 히터</a> 49,990원 (2026-12-18 확인) — 조용하지만 예열이 느립니다.</li>
+<li><a href="https://link.coupang.com/a/jy0SuM4B3I" rel="sponsored nofollow">NICESUN 8L 가습기</a> 59,300원 (2026-12-18 확인) — 겨울 건조 대책용이나 초기고장 지적이 표본에서 9건으로 많았습니다.</li></ul>
+<h2>단점과 맞지 않는 경우</h2>
+<p>넓은 거실을 데우려는 경우 소형 히터는 난방 범위가 좁아 요금만 늘어납니다. 취침 중 장시간 사용은 과열·탄내 우려 후기가 있어 타이머와 전도 안전장치를 확인하세요. 직접 사용 후기가 아니라 요금 계산과 후기 표본 집계입니다.</p>
+</article></main></body></html>
