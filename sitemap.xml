@@ -43,6 +43,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://ilsang-log.shop/posts/가습기-물때-청소주기.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ilsang-log.shop/posts/히터-전기요금.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
