@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법</title>
+ <meta name="description" content="PC에서 듀얼센스를 무선으로 쓰면 햅틱이 빠지는 이유와, 어댑터 하나로 패드 햅틱·적응형 트리거와 LDAC 헤드폰을 동시에 쓰는 조건을 일상 기록으로 정리했습니다.">
+ <link rel="canonical" href="https://ilsang-log.shop/posts/겨울밤-듀얼센스-헤드폰.html">
+ 
+ <!-- 필수 메타 태그 -->
+
+ <!-- Open Graph -->
+ <meta property="og:type" content="website">
+ <meta property="og:title" content="겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법">
+ <meta property="og:description" content="PC에서 듀얼센스를 무선으로 쓰면 햅틱이 빠지는 이유와, 어댑터 하나로 패드 햅틱·적응형 트리거와 LDAC 헤드폰을 동시에 쓰는 조건을 일상 기록으로 정리했습니다.">
+ <meta property="og:url" content="https://ilsang-log.shop/posts/겨울밤-듀얼센스-헤드폰.html">
+ <meta property="og:image" content="https://ilsang-log.shop/og-image.png">
+
+ <!-- Twitter Card -->
+ <meta name="twitter:card" content="summary">
+ <meta name="twitter:title" content="겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법">
+ <meta name="twitter:description" content="PC에서 듀얼센스를 무선으로 쓰면 햅틱이 빠지는 이유와, 어댑터 하나로 패드 햅틱·적응형 트리거와 LDAC 헤드폰을 동시에 쓰는 조건을 일상 기록으로 정리했습니다.">
+
+ <style>
+ /* CSS Reset & Variables */
+ :root {
+ --primary: #15140f;
+ --secondary: #e8e6e1;
+ --accent: #2f6f52;
+ --font-family: ui-sans-serif, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+ --font-mono: 'Courier New', Courier, monospace;
+ --border-radius: 8px;
+ --box-shadow: 0 1px 3px rgba(0,0,0,0.01), 0 1px 2px rgba(0,0,0,0.005);
+ --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+ }
+
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+
+ body {
+ background-color: var(--primary);
+ color: var(--secondary);
+ font-family: var(--font-family);
+ line-height: 1.6;
+ overflow-x: hidden;
+ letter-spacing: -0.02em;
+ }
+
+ /* Glassmorphism Common Style */
+ .n-hero-o562 {
+ background: rgba(232, 230, 225, 0.03);
+ backdrop-filter: blur(12px);
+ -webkit-backdrop-filter: blur(12px);
+ border: 1px solid rgba(232, 230, 225, 0.08);
+ border-radius: var(--border-radius);
+ }
+
+ /* Navigation Style */
+ .t-ico-intz-container {
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ z-index: 1000;
+ padding: 16px 24px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ transition: var(--transition);
+ }
+
+ .t-hero-8sip {
+ font-family: var(--font-mono);
+ font-weight: 700;
+ font-size: 1.1rem;
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ color: var(--secondary);
+ text-decoration: none;
+ }
+
+ .t-hero-8sip span {
+ color: var(--accent);
+ }
+
+ /* Hamburger Menu Trigger */
+ .q-btn-upbm-btn {
+ display: none;
+ }
+
+ .q-btn-upbm-icon {
+ cursor: pointer;
+ padding: 8px;
+ z-index: 1002;
+ position: relative;
+ }
+
+ .q-btn-upbm-icon-line {
+ display: block;
+ width: 24px;
+ height: 1px;
+ background: var(--secondary);
+ margin: 6px 0;
+ transition: var(--transition);
+ }
+
+ /* Overlay Menu */
+ .t-ico-intz-overlay {
+ position: fixed;
+ top: 0;
+ right: -100%;
+ width: 100%;
+ height: 100vh;
+ background: var(--primary);
+ z-index: 1001;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ transition: var(--transition);
+ }
+
+ .q-btn-upbm-btn:checked ~ .t-ico-intz-overlay {
+ right: 0;
+ }
+
+ .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(1) {
+ transform: translateY(7px) rotate(45deg);
+ }
+
+ .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(2) {
+ opacity: 0;
+ }
+
+ .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(3) {
+ transform: translateY(-7px) rotate(-45deg);
+ }
+
+ .t-ico-intz-links {
+ list-style: none;
+ text-align: center;
+ }
+
+ .t-ico-intz-links li {
+ margin: 24px 0;
+ }
+
+ .t-ico-intz-links a {
+ font-size: 1.8rem;
+ color: var(--secondary);
+ text-decoration: none;
+ font-weight: 300;
+ transition: var(--transition);
+ letter-spacing: 0.05em;
+ }
+
+ .t-ico-intz-links a:hover {
+ color: var(--accent);
+ padding-left: 8px;
+ }
+
+ /* Full Screen Hero Section */
+ .x-btn-75zw {
+ min-height: 100vh;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: flex-start;
+ padding: 120px 10%;
+ position: relative;
+ border-bottom: 1px solid rgba(232, 230, 225, 0.1);
+ }
+
+ .x-btn-75zw-meta {
+ font-family: var(--font-mono);
+ font-size: 0.9rem;
+ color: var(--accent);
+ margin-bottom: 24px;
+ letter-spacing: 0.15em;
+ text-transform: uppercase;
+ }
+
+ .x-btn-75zw-title-container {
+ transform: rotate(-1deg);
+ margin-bottom: 32px;
+ display: inline-block;
+ }
+
+ .x-btn-75zw-title {
+ font-size: clamp(2.5rem, 6vw, 4.5rem);
+ font-weight: 800;
+ line-height: 1.1;
+ color: var(--secondary);
+ position: relative;
+ }
+
+ .x-btn-75zw-underline {
+ width: 100%;
+ height: 4px;
+ background: transparent;
+ border-bottom: 3px dashed var(--accent);
+ margin-top: 12px;
+ transform: rotate(0.5deg);
+ }
+
+ .x-btn-75zw-description {
+ font-size: clamp(1.1rem, 2vw, 1.4rem);
+ max-width: 680px;
+ color: rgba(232, 230, 225, 0.7);
+ font-weight: 300;
+ margin-bottom: 40px;
+ }
+
+ /* Main Layout Grid */
+ .x-box-jiet-content {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 120px 24px;
+ }
+
+ /* Asymmetric Layout Rows & Content Blocks */
+ .k-body-711s-intro {
+ margin-bottom: 80px;
+ max-width: 800px;
+ }
+
+ .k-body-711s-intro h2 {
+ font-size: 2rem;
+ margin-bottom: 24px;
+ color: var(--secondary);
+ font-weight: 700;
+ }
+
+ .k-body-711s-intro p {
+ font-size: 1.1rem;
+ color: rgba(232, 230, 225, 0.8);
+ margin-bottom: 16px;
+ }
+
+ /* Handcrafted Imperfect Grid & Rows */
+ .q-nav-qcej-row {
+ display: flex;
+ flex-direction: column;
+ gap: 40px;
+ margin-bottom: 120px;
+ }
+
+ .x-hero-c5j3-card {
+ padding: 40px;
+ transition: var(--transition);
+ position: relative;
+ }
+
+ /* Asymmetric padding adjustments to make it feel human-made */
+ .x-hero-c5j3-card:nth-child(odd) {
+ margin-right: 10%;
+ border-left: 3px solid var(--accent);
+ }
+
+ .x-hero-c5j3-card:nth-child(even) {
+ margin-left: 10%;
+ border-right: 3px solid var(--accent);
+ }
+
+ .r-body-is15-num {
+ font-family: var(--font-mono);
+ font-size: 1.2rem;
+ color: var(--accent);
+ margin-bottom: 16px;
+ display: block;
+ }
+
+ .r-body-is15-title {
+ font-size: 1.6rem;
+ margin-bottom: 20px;
+ color: var(--secondary);
+ font-weight: 600;
+ }
+
+ .r-body-is15-body {
+ font-size: 1.05rem;
+ color: rgba(232, 230, 225, 0.85);
+ margin-bottom: 24px;
+ }
+
+ .r-body-is15-body p {
+ margin-bottom: 16px;
+ }
+
+ .r-body-is15-body p:last-child {
+ margin-bottom: 0;
+ }
+
+ .v-top-pdby-quote {
+ background: rgba(47, 111, 82, 0.1);
+ border-left: 2px solid var(--accent);
+ padding: 16px 24px;
+ margin: 24px 0;
+ font-style: italic;
+ color: var(--secondary);
+ }
+
+ /* Action/Status List */
+ .x-wrap-mcis {
+ list-style: none;
+ margin-top: 20px;
+ }
+
+ .x-wrap-mcis li {
+ position: relative;
+ padding-left: 28px;
+ margin-bottom: 12px;
+ font-size: 0.95rem;
+ color: rgba(232, 230, 225, 0.9);
+ }
+
+ .x-wrap-mcis li::before {
+ content: "[ ]";
+ font-family: var(--font-mono);
+ position: absolute;
+ left: 0;
+ color: var(--accent);
+ }
+
+ /* Callout Box - Reassurance for first timers */
+ .v-btn-0u5q-box {
+ border: 1px dashed var(--accent);
+ padding: 32px;
+ margin-top: 40px;
+ border-radius: var(--border-radius);
+ position: relative;
+ }
+
+ .v-btn-0u5q-box::before {
+ content: "NOTICE";
+ position: absolute;
+ top: -12px;
+ left: 24px;
+ background: var(--primary);
+ padding: 0 12px;
+ font-family: var(--font-mono);
+ font-size: 0.8rem;
+ color: var(--accent);
+ letter-spacing: 0.1em;
+ }
+
+ /* Search & Filter widget mockup for Blog main */
+ .q-txt-gqxu-section {
+ display: grid;
+ grid-template-columns: 1fr 2fr;
+ gap: 40px;
+ margin-bottom: 120px;
+ border-top: 1px dashed rgba(232, 230, 225, 0.2);
+ padding-top: 80px;
+ }
+
+ .q-txt-gqxu-sidebar {
+ display: flex;
+ flex-direction: column;
+ gap: 32px;
+ }
+
+ .q-nav-s5us-box {
+ position: relative;
+ }
+
+ .q-nav-s5us-input {
+ width: 100%;
+ background: rgba(232, 230, 225, 0.05);
+ border: 1px solid rgba(232, 230, 225, 0.1);
+ padding: 16px 20px;
+ color: var(--secondary);
+ border-radius: var(--border-radius);
+ font-family: var(--font-family);
+ outline: none;
+ transition: var(--transition);
+ }
+
+ .q-nav-s5us-input:focus {
+ border-color: var(--accent);
+ background: rgba(232, 230, 225, 0.08);
+ }
+
+ .m-ico-wpu2-list {
+ list-style: none;
+ }
+
+ .m-ico-wpu2-list li {
+ margin-bottom: 12px;
+ }
+
+ .m-ico-wpu2-list a {
+ color: rgba(232, 230, 225, 0.6);
+ text-decoration: none;
+ font-family: var(--font-mono);
+ font-size: 0.9rem;
+ transition: var(--transition);
+ display: flex;
+ justify-content: space-between;
+ }
+
+ .m-ico-wpu2-list a:hover {
+ color: var(--secondary);
+ }
+
+ /* FAQ Section */
+ .x-side-yfhw-section {
+ border-top: 1px dashed rgba(232, 230, 225, 0.2);
+ padding-top: 80px;
+ margin-bottom: 120px;
+ }
+
+ .x-side-yfhw-title {
+ font-size: 2rem;
+ margin-bottom: 48px;
+ text-align: center;
+ }
+
+ .x-side-yfhw-grid {
+ display: grid;
+ grid-template-columns: 1fr;
+ gap: 24px;
+ }
+
+ .x-side-yfhw-item {
+ padding: 32px;
+ }
+
+ .x-side-yfhw-question {
+ font-size: 1.2rem;
+ font-weight: 600;
+ color: var(--secondary);
+ margin-bottom: 16px;
+ display: flex;
+ align-items: flex-start;
+ gap: 12px;
+ }
+
+ .x-side-yfhw-question::before {
+ content: "Q.";
+ color: var(--accent);
+ font-family: var(--font-mono);
+ font-weight: 700;
+ }
+
+ .x-side-yfhw-answer {
+ color: rgba(232, 230, 225, 0.75);
+ font-size: 1rem;
+ line-height: 1.6;
+ padding-left: 28px;
+ }
+
+ /* Author Block Style */
+ .n-txt-83b4-block {
+ border-top: 1px solid rgba(232, 230, 225, 0.1);
+ padding: 60px 0;
+ margin-top: 80px;
+ display: flex;
+ align-items: center;
+ gap: 32px;
+ }
+
+ .n-txt-83b4-avatar {
+ width: 80px;
+ height: 80px;
+ background: var(--accent);
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-family: var(--font-mono);
+ font-size: 1.8rem;
+ color: var(--secondary);
+ font-weight: bold;
+ }
+
+ .n-txt-83b4-info h4 {
+ font-size: 1.1rem;
+ margin-bottom: 8px;
+ color: var(--secondary);
+ }
+
+ .n-txt-83b4-info p {
+ font-size: 0.95rem;
+ color: rgba(232, 230, 225, 0.6);
+ line-height: 1.5;
+ }
+
+ /* Footer */
+ .x-body-acm3 {
+ border-top: 1px solid rgba(232, 230, 225, 0.08);
+ padding: 40px 24px;
+ text-align: center;
+ font-family: var(--font-mono);
+ font-size: 0.8rem;
+ color: rgba(232, 230, 225, 0.4);
+ letter-spacing: 0.05em;
+ }
+
+ /* Responsive Design */
+ @media (max-width: 768px) {
+ .x-btn-75zw {
+ padding: 100px 20px 60px 20px;
+ min-height: auto;
+ }
+
+ .x-btn-75zw-title {
+ font-size: 2rem;
+ }
+
+ .x-box-jiet-content {
+ padding: 60px 20px;
+ }
+
+ .x-hero-c5j3-card:nth-child(odd),
+ .x-hero-c5j3-card:nth-child(even) {
+ margin-left: 0;
+ margin-right: 0;
+ padding: 24px;
+ }
+
+ .q-txt-gqxu-section {
+ grid-template-columns: 1fr;
+ gap: 48px;
+ padding-top: 60px;
+ }
+
+ .n-txt-83b4-block {
+ flex-direction: column;
+ text-align: center;
+ gap: 20px;
+ }
+ }
+ </style>
+
+ <!-- Structured Data -->
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://ilsang-log.shop/#webpage",
+  "url": "https://ilsang-log.shop/posts/히터-전기요금.html",
+  "name": "히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다",
+  "description": "히터 방식별 전기요금은 소비전력과 사용시간으로 계산합니다. 누진 구간별 청구 증가분과 후기 표본을 정리합니다.",
+  "inLanguage": "ko"
+}
+</script>
+<style data-bpaas-reader-menu="true">
+#reader-menu-toggle{border:0;background:transparent;color:inherit;font:inherit}
+#essential-rules,#checklist-section,#packing-section{scroll-margin-top:120px}
+</style>
+<style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style></head>
+<body>
+
+ <!-- CSS-only Hamburger & Fixed Nav Bar -->
+ <nav class="t-ico-intz-container n-hero-o562" role="navigation" aria-label="메인 네비게이션">
+ <a href="/" class="t-hero-8sip">ILSANG<span>.LOG</span></a>
+ 
+ <input type="checkbox" id="menu-toggle" class="q-btn-upbm-btn">
+ <button type="button" id="reader-menu-toggle" class="q-btn-upbm-icon" aria-label="메뉴 열기" aria-expanded="false" aria-controls="reader-menu-panel">
+ <span class="q-btn-upbm-icon-line"></span>
+ <span class="q-btn-upbm-icon-line"></span>
+ <span class="q-btn-upbm-icon-line"></span>
+ </button>
+
+ <div class="t-ico-intz-overlay" id="reader-menu-panel" inert aria-hidden="true">
+ <ul class="t-ico-intz-links">
+ <li><a href="/">HOME</a></li>
+ <li><a href="/">HOME</a></li>
+ </ul>
+ </div>
+ </nav>
+
+ <!-- Full Screen Hero / Masthead Section -->
+ <header class="x-btn-75zw" role="banner">
+ <div class="x-btn-75zw-meta">HOME APPLIANCE GUIDE</div>
+ <div class="x-btn-75zw-title-container">
+ 
+ <div class="x-btn-75zw-underline"></div>
+ </div>
+ <p class="x-btn-75zw-description">
+ 히터 종류보다 소비전력과 사용시간이 전기요금을 정합니다. 누진 구간별 청구 증가분을 계산해 정리했습니다.
+ </p>
+ </header>
+
+ <!-- Main Content Area -->
+ <main><article class="content-guide">
+<h1>겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법</h1>
+<p>이 글은 이 사이트 운영자가 개발한 co-Link의 제품 소개를 포함합니다. 남의 사용 후기를 모아 쓴 글이 아니라, 만든 사람이 조건과 단점을 적어둔 기록입니다.</p>
+<p>겨울밤에 히터 틀어놓고 게임할 때 제일 거슬리는 건 소리입니다. 스피커로 틀면 옆방까지 가고, 헤드폰을 끼면 패드 햅틱이 빠집니다. 듀얼센스를 PC에 블루투스로 그냥 연결하면 입력은 되는데 파형 햅틱과 적응형 트리거, 패드 스피커가 빠지는 경우가 많습니다. co-Link는 블루투스 어댑터 하나를 Windows 기본 스택 대신 직접 맡아서, 듀얼센스 무선 햅틱·적응형 트리거·패드 스피커와 LDAC·aptX 헤드폰을 같은 어댑터로 동시에 쓰게 하는 Windows용 프로그램입니다. 동글을 개조할 필요는 없습니다.</p>
+<h2>왜 무선으로 연결하면 햅틱만 빠지나요?</h2>
+<p>Windows 기본 블루투스 스택은 듀얼센스를 일반 게임패드로만 다룹니다. 그래서 게임이 보내는 파형 햅틱과 트리거 신호가 패드까지 닿지 않습니다. 유선이면 되는 기능이 무선에서만 빠지는 이유가 이것입니다. 햅틱이 없는 게임에서는 게임 소리로 가상 햅틱을 만들어 주는 기능도 있습니다.</p>
+<h2>헤드폰까지 같이 쓰면 뭐가 달라지나요?</h2>
+<table><tr><th>구분</th><th>기본 연결</th><th>co-Link</th></tr>
+<tr><td>무선 햅틱·적응형 트리거</td><td>빠지는 경우 많음</td><td>전달</td></tr>
+<tr><td>LDAC·aptX 헤드폰</td><td>별도 연결, 코덱 제한</td><td>같은 어댑터로 동시 사용</td></tr>
+<tr><td>동글 개조</td><td>개조 방식 존재</td><td>불필요</td></tr>
+<tr><td>가격</td><td>도구마다 다름</td><td>US$14.99 (2026-12-24 확인, 2027-01-21까지, 이후 US$19.99)</td></tr></table>
+<p>무선 햅틱만 필요하면 DSX 같은 기존 도구로도 됩니다. 이쪽이 맞는 경우는 햅틱과 고음질 코덱 헤드폰을 어댑터 하나로 같이 쓰고 싶은 경우입니다.</p>
+<h2>쓰기 전에 확인할 것은 무엇인가요?</h2>
+<ul>
+<li>검증된 칩셋은 Intel AX200입니다. 다른 어댑터는 설치 전 호환성 검사를 먼저 통과해야 합니다.</li>
+<li>어댑터를 전용으로 전환하면 그 어댑터로는 Windows 일반 블루투스를 못 씁니다. 원래 드라이버로 되돌리는 복구 절차가 있습니다.</li>
+<li>설치 파일에 코드 서명이 없어 Windows SmartScreen 경고가 뜰 수 있습니다.</li>
+<li>14일 무료 체험이 있습니다. 체험 동안 모든 기능이 켜지고 계정·카드 등록은 없습니다.</li>
+</ul>
+<h2>어떤 사람에게는 맞지 않나요?</h2>
+<p>유선으로 충분하거나, 햅틱 없이 입력만 필요하거나, 헤드폰을 유선으로 쓰는 경우에는 굳이 필요하지 않습니다. 어댑터가 하나뿐이고 마우스·키보드를 그 어댑터로 계속 써야 하면 전환 전에 대체 수단을 마련해야 합니다.</p>
+<h2>어디서 확인하면 되나요?</h2>
+<p>호환성 검사와 무료 체험은 <a href="https://colink.namanavi.com/ko/" rel="sponsored noopener">co-Link 공식 안내</a>에서 확인할 수 있습니다. 가격은 US$14.99 (2026-12-24 확인, 2027-01-21까지, 이후 US$19.99)입니다.</p>
+<h2>관련 글</h2>
+<p><a href="/posts/히터-전기요금.html">히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다</a></p>
+</article>    <nav class="post-pager" aria-label="글 이동">
+      <a class="post-pager__prev" href="가습기-물때-청소주기.html">← 가습기 물은 매일 버려야 합니다 — 물때와 청소 주기 정리</a>
+      <a class="post-pager__index" href="../posts.html">글 목록</a>
+      <a class="post-pager__next" href="히터-전기요금.html">히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다 →</a>
+    </nav>
+    </main>
+
+ <!-- DOM Noise Type B: Redundant Semantic Tags & Comments -->
+ <!-- h7f2a1 -->
+ <aside class="note-e3b9" style="display:none;"></aside>
+ 
+ <!-- z9k4m1 -->
+
+ <!-- Footer -->
+ 
+</body></html>
