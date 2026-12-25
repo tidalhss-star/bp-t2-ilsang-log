@@ -622,7 +622,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 </style>
 <script>
 function heaterBill(kwh,season,volt,fuel){
-  var R=volt==='high'?{base:[730,1260,6060],unit:[105,174,242.3],o}:{base:[910,1600,7300],unit:[120,214.6,307.3],o};
+  var R=volt==='high'?{base:[730,1260,6060],unit:[105,174,242.3],over:593.3}:{base:[910,1600,7300],unit:[120,214.6,307.3],over:736.2};
   if(kwh<=0)return 0;
   var step=kwh<=200?0:kwh<=400?1:2;
   var energy=Math.min(kwh,200)*R.unit[0]+Math.max(0,Math.min(kwh,400)-200)*R.unit[1];
