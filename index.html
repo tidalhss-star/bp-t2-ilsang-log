@@ -6,537 +6,13 @@
  <title>겨울 생활 가이드 — 히터 전기요금과 가습기 청소 주기</title>
  <meta name="description" content="히터 전기요금은 종류보다 소비전력과 사용시간이 정하고, 가습기 물은 매일 버리는 것이 기준입니다. 겨울 생활 결정에 필요한 계산과 청소 주기를 정리합니다.">
   <link rel="canonical" href="https://ilsang-log.shop/">
- 
- <!-- 필수 메타 태그 -->
-
- <!-- Open Graph -->
  <meta property="og:type" content="website">
  <meta property="og:title" content="겨울 생활 가이드 — 히터 전기요금과 가습기 청소 주기">
  <meta property="og:description" content="히터 전기요금은 종류보다 소비전력과 사용시간이 정하고, 가습기 물은 매일 버리는 것이 기준입니다. 겨울 생활 결정에 필요한 계산과 청소 주기를 정리합니다.">
  <meta property="og:url" content="https://ilsang-log.shop/">
- <meta property="og:image" content="https://ilsang-log.shop/og-image.png">
-
- <!-- Twitter Card -->
  <meta name="twitter:card" content="summary">
  <meta name="twitter:title" content="겨울 생활 가이드 — 히터 전기요금과 가습기 청소 주기">
  <meta name="twitter:description" content="히터 전기요금은 종류보다 소비전력과 사용시간이 정하고, 가습기 물은 매일 버리는 것이 기준입니다. 겨울 생활 결정에 필요한 계산과 청소 주기를 정리합니다.">
-
- <style>
- /* CSS Reset & Variables */
- :root {
- --primary: #15140f;
- --secondary: #e8e6e1;
- --accent: #2f6f52;
- --font-family: ui-sans-serif, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
- --font-mono: 'Courier New', Courier, monospace;
- --border-radius: 8px;
- --box-shadow: 0 1px 3px rgba(0,0,0,0.01), 0 1px 2px rgba(0,0,0,0.005);
- --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
- }
-
- * {
- box-sizing: border-box;
- margin: 0;
- padding: 0;
- }
-
- body {
- background-color: var(--primary);
- color: var(--secondary);
- font-family: var(--font-family);
- line-height: 1.6;
- overflow-x: hidden;
- letter-spacing: -0.02em;
- }
-
- /* Glassmorphism Common Style */
- .n-hero-o562 {
- background: rgba(232, 230, 225, 0.03);
- backdrop-filter: blur(12px);
- -webkit-backdrop-filter: blur(12px);
- border: 1px solid rgba(232, 230, 225, 0.08);
- border-radius: var(--border-radius);
- }
-
- /* Navigation Style */
- .t-ico-intz-container {
- position: fixed;
- top: 0;
- left: 0;
- width: 100%;
- z-index: 1000;
- padding: 16px 24px;
- display: flex;
- justify-content: space-between;
- align-items: center;
- transition: var(--transition);
- }
-
- .t-hero-8sip {
- font-family: var(--font-mono);
- font-weight: 700;
- font-size: 1.1rem;
- text-transform: uppercase;
- letter-spacing: 0.1em;
- color: var(--secondary);
- text-decoration: none;
- }
-
- .t-hero-8sip span {
- color: var(--accent);
- }
-
- /* Hamburger Menu Trigger */
- .q-btn-upbm-btn {
- display: none;
- }
-
- .q-btn-upbm-icon {
- cursor: pointer;
- padding: 8px;
- z-index: 1002;
- position: relative;
- }
-
- .q-btn-upbm-icon-line {
- display: block;
- width: 24px;
- height: 1px;
- background: var(--secondary);
- margin: 6px 0;
- transition: var(--transition);
- }
-
- /* Overlay Menu */
- .t-ico-intz-overlay {
- position: fixed;
- top: 0;
- right: -100%;
- width: 100%;
- height: 100vh;
- background: var(--primary);
- z-index: 1001;
- display: flex;
- flex-direction: column;
- justify-content: center;
- align-items: center;
- transition: var(--transition);
- }
-
- .q-btn-upbm-btn:checked ~ .t-ico-intz-overlay {
- right: 0;
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(1) {
- transform: translateY(7px) rotate(45deg);
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(2) {
- opacity: 0;
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(3) {
- transform: translateY(-7px) rotate(-45deg);
- }
-
- .t-ico-intz-links {
- list-style: none;
- text-align: center;
- }
-
- .t-ico-intz-links li {
- margin: 24px 0;
- }
-
- .t-ico-intz-links a {
- font-size: 1.8rem;
- color: var(--secondary);
- text-decoration: none;
- font-weight: 300;
- transition: var(--transition);
- letter-spacing: 0.05em;
- }
-
- .t-ico-intz-links a:hover {
- color: var(--accent);
- padding-left: 8px;
- }
-
- /* Full Screen Hero Section */
- .x-btn-75zw {
- min-height: 100vh;
- display: flex;
- flex-direction: column;
- justify-content: center;
- align-items: flex-start;
- padding: 120px 10%;
- position: relative;
- border-bottom: 1px solid rgba(232, 230, 225, 0.1);
- }
-
- .x-btn-75zw-meta {
- font-family: var(--font-mono);
- font-size: 0.9rem;
- color: var(--accent);
- margin-bottom: 24px;
- letter-spacing: 0.15em;
- text-transform: uppercase;
- }
-
- .x-btn-75zw-title-container {
- transform: rotate(-1deg);
- margin-bottom: 32px;
- display: inline-block;
- }
-
- .x-btn-75zw-title {
- font-size: clamp(2.5rem, 6vw, 4.5rem);
- font-weight: 800;
- line-height: 1.1;
- color: var(--secondary);
- position: relative;
- }
-
- .x-btn-75zw-underline {
- width: 100%;
- height: 4px;
- background: transparent;
- border-bottom: 3px dashed var(--accent);
- margin-top: 12px;
- transform: rotate(0.5deg);
- }
-
- .x-btn-75zw-description {
- font-size: clamp(1.1rem, 2vw, 1.4rem);
- max-width: 680px;
- color: rgba(232, 230, 225, 0.7);
- font-weight: 300;
- margin-bottom: 40px;
- }
-
- /* Main Layout Grid */
- .x-box-jiet-content {
- max-width: 1200px;
- margin: 0 auto;
- padding: 120px 24px;
- }
-
- /* Asymmetric Layout Rows & Content Blocks */
- .k-body-711s-intro {
- margin-bottom: 80px;
- max-width: 800px;
- }
-
- .k-body-711s-intro h2 {
- font-size: 2rem;
- margin-bottom: 24px;
- color: var(--secondary);
- font-weight: 700;
- }
-
- .k-body-711s-intro p {
- font-size: 1.1rem;
- color: rgba(232, 230, 225, 0.8);
- margin-bottom: 16px;
- }
-
- /* Handcrafted Imperfect Grid & Rows */
- .q-nav-qcej-row {
- display: flex;
- flex-direction: column;
- gap: 40px;
- margin-bottom: 120px;
- }
-
- .x-hero-c5j3-card {
- padding: 40px;
- transition: var(--transition);
- position: relative;
- }
-
- /* Asymmetric padding adjustments to make it feel human-made */
- .x-hero-c5j3-card:nth-child(odd) {
- margin-right: 10%;
- border-left: 3px solid var(--accent);
- }
-
- .x-hero-c5j3-card:nth-child(even) {
- margin-left: 10%;
- border-right: 3px solid var(--accent);
- }
-
- .r-body-is15-num {
- font-family: var(--font-mono);
- font-size: 1.2rem;
- color: var(--accent);
- margin-bottom: 16px;
- display: block;
- }
-
- .r-body-is15-title {
- font-size: 1.6rem;
- margin-bottom: 20px;
- color: var(--secondary);
- font-weight: 600;
- }
-
- .r-body-is15-body {
- font-size: 1.05rem;
- color: rgba(232, 230, 225, 0.85);
- margin-bottom: 24px;
- }
-
- .r-body-is15-body p {
- margin-bottom: 16px;
- }
-
- .r-body-is15-body p:last-child {
- margin-bottom: 0;
- }
-
- .v-top-pdby-quote {
- background: rgba(47, 111, 82, 0.1);
- border-left: 2px solid var(--accent);
- padding: 16px 24px;
- margin: 24px 0;
- font-style: italic;
- color: var(--secondary);
- }
-
- /* Action/Status List */
- .x-wrap-mcis {
- list-style: none;
- margin-top: 20px;
- }
-
- .x-wrap-mcis li {
- position: relative;
- padding-left: 28px;
- margin-bottom: 12px;
- font-size: 0.95rem;
- color: rgba(232, 230, 225, 0.9);
- }
-
- .x-wrap-mcis li::before {
- content: "[ ]";
- font-family: var(--font-mono);
- position: absolute;
- left: 0;
- color: var(--accent);
- }
-
- /* Callout Box - Reassurance for first timers */
- .v-btn-0u5q-box {
- border: 1px dashed var(--accent);
- padding: 32px;
- margin-top: 40px;
- border-radius: var(--border-radius);
- position: relative;
- }
-
- .v-btn-0u5q-box::before {
- content: "NOTICE";
- position: absolute;
- top: -12px;
- left: 24px;
- background: var(--primary);
- padding: 0 12px;
- font-family: var(--font-mono);
- font-size: 0.8rem;
- color: var(--accent);
- letter-spacing: 0.1em;
- }
-
- /* Search & Filter widget mockup for Blog main */
- .q-txt-gqxu-section {
- display: grid;
- grid-template-columns: 1fr 2fr;
- gap: 40px;
- margin-bottom: 120px;
- border-top: 1px dashed rgba(232, 230, 225, 0.2);
- padding-top: 80px;
- }
-
- .q-txt-gqxu-sidebar {
- display: flex;
- flex-direction: column;
- gap: 32px;
- }
-
- .q-nav-s5us-box {
- position: relative;
- }
-
- .q-nav-s5us-input {
- width: 100%;
- background: rgba(232, 230, 225, 0.05);
- border: 1px solid rgba(232, 230, 225, 0.1);
- padding: 16px 20px;
- color: var(--secondary);
- border-radius: var(--border-radius);
- font-family: var(--font-family);
- outline: none;
- transition: var(--transition);
- }
-
- .q-nav-s5us-input:focus {
- border-color: var(--accent);
- background: rgba(232, 230, 225, 0.08);
- }
-
- .m-ico-wpu2-list {
- list-style: none;
- }
-
- .m-ico-wpu2-list li {
- margin-bottom: 12px;
- }
-
- .m-ico-wpu2-list a {
- color: rgba(232, 230, 225, 0.6);
- text-decoration: none;
- font-family: var(--font-mono);
- font-size: 0.9rem;
- transition: var(--transition);
- display: flex;
- justify-content: space-between;
- }
-
- .m-ico-wpu2-list a:hover {
- color: var(--secondary);
- }
-
- /* FAQ Section */
- .x-side-yfhw-section {
- border-top: 1px dashed rgba(232, 230, 225, 0.2);
- padding-top: 80px;
- margin-bottom: 120px;
- }
-
- .x-side-yfhw-title {
- font-size: 2rem;
- margin-bottom: 48px;
- text-align: center;
- }
-
- .x-side-yfhw-grid {
- display: grid;
- grid-template-columns: 1fr;
- gap: 24px;
- }
-
- .x-side-yfhw-item {
- padding: 32px;
- }
-
- .x-side-yfhw-question {
- font-size: 1.2rem;
- font-weight: 600;
- color: var(--secondary);
- margin-bottom: 16px;
- display: flex;
- align-items: flex-start;
- gap: 12px;
- }
-
- .x-side-yfhw-question::before {
- content: "Q.";
- color: var(--accent);
- font-family: var(--font-mono);
- font-weight: 700;
- }
-
- .x-side-yfhw-answer {
- color: rgba(232, 230, 225, 0.75);
- font-size: 1rem;
- line-height: 1.6;
- padding-left: 28px;
- }
-
- /* Author Block Style */
- .n-txt-83b4-block {
- border-top: 1px solid rgba(232, 230, 225, 0.1);
- padding: 60px 0;
- margin-top: 80px;
- display: flex;
- align-items: center;
- gap: 32px;
- }
-
- .n-txt-83b4-avatar {
- width: 80px;
- height: 80px;
- background: var(--accent);
- border-radius: 50%;
- display: flex;
- align-items: center;
- justify-content: center;
- font-family: var(--font-mono);
- font-size: 1.8rem;
- color: var(--secondary);
- font-weight: bold;
- }
-
- .n-txt-83b4-info h4 {
- font-size: 1.1rem;
- margin-bottom: 8px;
- color: var(--secondary);
- }
-
- .n-txt-83b4-info p {
- font-size: 0.95rem;
- color: rgba(232, 230, 225, 0.6);
- line-height: 1.5;
- }
-
- /* Footer */
- .x-body-acm3 {
- border-top: 1px solid rgba(232, 230, 225, 0.08);
- padding: 40px 24px;
- text-align: center;
- font-family: var(--font-mono);
- font-size: 0.8rem;
- color: rgba(232, 230, 225, 0.4);
- letter-spacing: 0.05em;
- }
-
- /* Responsive Design */
- @media (max-width: 768px) {
- .x-btn-75zw {
- padding: 100px 20px 60px 20px;
- min-height: auto;
- }
-
- .x-btn-75zw-title {
- font-size: 2rem;
- }
-
- .x-box-jiet-content {
- padding: 60px 20px;
- }
-
- .x-hero-c5j3-card:nth-child(odd),
- .x-hero-c5j3-card:nth-child(even) {
- margin-left: 0;
- margin-right: 0;
- padding: 24px;
- }
-
- .q-txt-gqxu-section {
- grid-template-columns: 1fr;
- gap: 48px;
- padding-top: 60px;
- }
-
- .n-txt-83b4-block {
- flex-direction: column;
- text-align: center;
- gap: 20px;
- }
- }
- </style>
-
- <!-- Structured Data -->
  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -548,11 +24,51 @@
   "inLanguage": "ko"
 }
 </script>
-<style data-bpaas-reader-menu="true">
-#reader-menu-toggle{border:0;background:transparent;color:inherit;font:inherit}
-#essential-rules,#checklist-section,#packing-section{scroll-margin-top:120px}
+<meta property="article:modified_time" content="2026-12-28">
+<style>
+:root{color-scheme:dark;--ink:#f4f2e9;--quiet:#c4c8be;--green:#a3e4bb;--gold:#ffd493;--line:#484d43;--panel:#22271f;--paper:#151712}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.04rem/1.75 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--green);text-underline-offset:.23em;text-decoration-thickness:1px}
+a:hover{color:white;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding-left:1.3em}li+li{margin-top:.7em}
+h1,h2,h3{text-wrap:balance;letter-spacing:-.045em;line-height:1.36}
+h1{font-size:clamp(1.75rem,4vw,2.75rem);margin:.36em 0}
+h2{font-size:clamp(1.35rem,3vw,1.8rem);padding-top:.8em;margin:1.35em 0 .6em;border-top:1px solid var(--line)}
+h3{font-size:1.18rem;margin:1.5em 0 .6em}
+p,ul{margin-bottom:1.05em}
+[id]{scroll-margin-top:1.25rem}
+main,.bar,footer{width:min(100% - 2rem,49rem);margin:auto}
+.bar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin-bottom:clamp(1.45rem,4vw,3rem);min-height:4.25rem}
+.bar a,.bar button,.jump a,footer a{display:inline-flex;align-items:center;min-height:44px}
+.brand,.tag{font:700 .86rem/1.45 ui-monospace,Consolas,monospace;letter-spacing:.1em;color:var(--green);text-decoration:none}
+.brand{font-size:1.07rem;color:var(--ink)}.brand span{color:var(--green)}
+footer{border-top:1px solid var(--line);padding:1rem 0 3rem;margin-top:2.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;font-size:.95rem;color:var(--quiet)}
+.lead{font-size:1.1rem;line-height:1.65}
+.note,figcaption{font-size:.96rem;color:var(--quiet)}
+main,.bar,footer{max-width:65rem;width:min(100% - 2rem,65rem)}
+.bar{position:relative}
+button{color:var(--green);border:none;background:none;font:inherit;cursor:pointer}
+[aria-expanded=true]{color:var(--gold)}
+#reader-menu-panel{position:absolute;top:100%;right:0;z-index:1;width:min(100%,21rem);border:1px solid var(--line);background:var(--panel);border-radius:.5rem;padding:.7em 1.3em;box-shadow:0 10px 24px #0004}
+#reader-menu-panel[inert]{display:none}
+#reader-menu-panel a{display:flex}
+h1{font-size:clamp(2rem,4vw,3.1rem)}
+.lead,.note{max-width:44rem}
+.routes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));margin:1.5rem 0}
+.routes a{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(1rem,3vw,1.55rem);background:var(--panel);border-radius:.7rem;border:1px solid var(--line);text-decoration:none}
+.routes a:hover{border-color:var(--green)}
+.routes b{font-size:1.3rem;line-height:1.45;color:var(--ink);letter-spacing:-.04em}
+.routes span{margin:.45rem 0 1rem;color:var(--quiet);font-size:1rem;line-height:1.6}
+.routes strong{margin-top:auto}
+.routes strong:after{content:" →"}
+.routes svg{width:2.4rem;height:2.4rem;margin-bottom:.95rem;fill:none;stroke:var(--green);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.routes a:first-child svg{stroke:var(--gold)}
+#winter-guide{max-width:47rem}
+@media(max-width:39rem){.routes a{padding-left:4.05rem}.routes svg{position:absolute;left:1rem;top:1.2rem;width:2.25rem;height:2.25rem}.routes{gap:.75rem}.routes span{margin:.3rem 0 .45rem}}
 </style>
-<meta property="article:modified_time" content="2026-12-26">
 <style data-post-index-reader-style="true">
 div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
@@ -561,79 +77,46 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 :where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style></head>
 <body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
-
- <!-- CSS-only Hamburger & Fixed Nav Bar -->
- <nav class="t-ico-intz-container n-hero-o562" role="navigation" aria-label="메인 네비게이션">
- <a href="/" class="t-hero-8sip">ILSANG<span>.LOG</span></a>
- 
- <input type="checkbox" id="menu-toggle" class="q-btn-upbm-btn">
- <button type="button" id="reader-menu-toggle" class="q-btn-upbm-icon" aria-label="메뉴 열기" aria-expanded="false" aria-controls="reader-menu-panel">
- <span class="q-btn-upbm-icon-line"></span>
- <span class="q-btn-upbm-icon-line"></span>
- <span class="q-btn-upbm-icon-line"></span>
- </button>
-
- <div class="t-ico-intz-overlay" id="reader-menu-panel" inert aria-hidden="true">
- <ul class="t-ico-intz-links">
- <li><a href="/">HOME</a></li>
- <li><a href="posts/히터-전기요금.html">히터 전기요금</a></li>
- <li><a href="posts/가습기-물때-청소주기.html">가습기 청소 주기</a></li>
-<li><a href="posts/겨울밤-듀얼센스-헤드폰.html">겨울밤 듀얼센스·헤드폰</a></li>
- <li><a href="#winter-guide">겨울 생활 안내</a></li>
- </ul>
- </div>
- </nav>
-
- <!-- Full Screen Hero / Masthead Section -->
- <header class="x-btn-75zw" role="banner">
- <div class="x-btn-75zw-meta">WINTER HOME GUIDE</div>
- <div class="x-btn-75zw-title-container">
- <h1 class="x-btn-75zw-title">겨울 생활, 히터 요금과 가습기 청소부터</h1>
- <div class="x-btn-75zw-underline"></div>
- </div>
- <p class="x-btn-75zw-description">
- 히터 전기요금은 종류보다 소비전력과 사용시간이 정하고, 가습기 물은 물통이 커도 매일 버리는 것이 기준입니다. 사기 전에 계산하고, 산 뒤에는 청소 주기를 지키는 겨울 생활 결정 가이드를 모았습니다.
- </p>
- <nav aria-label="겨울 생활 핵심 글" style="display:flex;flex-wrap:wrap;gap:16px;max-width:760px">
-  <a href="posts/히터-전기요금.html" style="display:block;flex:1 1 280px;padding:20px;border:1px solid rgba(232,230,225,0.25);border-left:3px solid var(--accent);border-radius:8px;color:var(--secondary);text-decoration:none">
-   <strong style="display:block;font-size:1.15rem;margin-bottom:8px">히터 전기요금 계산기 — 우리 집은 얼마가 늘어날까</strong>
-   <span style="opacity:.8">소비전력과 사용 시간, 평소 사용량을 넣으면 고지서에서 늘어날 금액이 나옵니다.</span>
-  </a>
-  <a href="posts/가습기-물때-청소주기.html" style="display:block;flex:1 1 280px;padding:20px;border:1px solid rgba(232,230,225,0.25);border-left:3px solid var(--accent);border-radius:8px;color:var(--secondary);text-decoration:none">
-   <strong style="display:block;font-size:1.15rem;margin-bottom:8px">가습기 물은 매일 버려야 합니다 — 물때와 청소 주기 정리</strong>
-   <span style="opacity:.8">매일 물 교체부터 주 1회 세척까지, 물때가 붙는 자리와 빼는 법을 정리했습니다.</span>
-  </a>
- </nav>
- </header>
-
- <!-- Main Content Area -->
- <main id="winter-guide">
-      <h2>이 사이트가 답하는 겨울 생활 질문</h2>
-      <div class="content">
-        <p>겨울 가전은 제품 이름보다 사용 조건이 비용과 위생을 정합니다. 히터는 어떤 방식이든 같은 소비전력을 같은 시간 켜면 전기요금이 같고, 가습기는 물통 용량이 커도 물을 오래 써도 되는 것이 아닙니다. 이 사이트는 그 두 가지처럼, 사기 전과 쓴 뒤에 실제로 갈리는 조건을 계산과 주기로 정리합니다.</p>
-        <h2>히터: 방식보다 소비전력과 사용시간</h2>
-        <p>PTC든 컨벡션이든 2,000W를 같은 시간 켜면 요금은 같습니다. 방식 차이는 데우는 속도와 소음, 난방 범위에서 갈립니다. 평소 사용량이 어느 누진 구간에 있는지에 따라 같은 히터의 청구 증가분이 달라지므로, 제품 후보를 보기 전에 <a href="posts/히터-전기요금.html">히터 종류보다 전기요금을 정하는 건 소비전력이라는 계산</a>부터 확인하세요.</p>
-        <h2>가습기 방식은 어떻게 골라야 할까요?</h2>
-        <p>초음파·가열·기화·복합식은 소비전력보다 세척을 감당할 수 있는지가 먼저 갈립니다. 매일 헹굴 수 있으면 초음파식, 어려우면 가열식이나 기화식이 맞습니다. <a href="posts/가습기-방식-비교.html">가습기 4방식 비교: 초음파·가열·기화·복합 중 내 방에 맞는 방식은?</a>에서 맞는 경우와 안 맞는 경우를 표로 확인하세요.</p>
-        <h2>가습기: 물통 크기가 아니라 청소 주기</h2>
-        <p>8L 대용량이라도 하루 지난 물은 버리고 물통을 헹군 뒤 새 물을 채우는 것이 기준이고, 물통 세척은 주 1회입니다. 물통 크기는 한 번에 채우는 양을 늘릴 뿐 청소 주기를 늘려주지 않습니다. 매일·이틀마다·주 1회로 나눈 <a href="posts/가습기-물때-청소주기.html">가습기 물때와 청소 주기 정리</a>에서 근거와 물때 빼는 법을 확인하세요.</p>
-        <h2>읽는 순서</h2>
-        <p>난방비부터 걱정이라면 히터 전기요금 계산을 먼저 보고, 히터를 켜면서 건조함이 문제라면 가습기 청소 주기로 이어서 보세요. 연결된 글에는 쿠팡파트너스 제휴 링크가 포함돼 있으며, 각 글 첫 부분에 고지와 가격 확인일을 함께 표시합니다.</p>
-      </div>
-    </main>
-
- <!-- DOM Noise Type B: Redundant Semantic Tags & Comments -->
- <!-- h7f2a1 -->
- <aside class="note-e3b9" style="display:none;"></aside>
- 
- <!-- z9k4m1 -->
-
- <!-- Footer -->
- 
-<footer class="x-body-acm3" role="contentinfo">
- <p>© 2024 ILSANG-LOG.SHOP. 겨울 생활 결정 가이드 — 히터 전기요금과 가습기 청소 주기.</p>
- </footer>
-
+<nav class="bar" aria-label="메인 메뉴">
+<a class="brand" href="/" aria-label="일상로그 홈">ILSANG<span>.LOG</span></a>
+<input type="checkbox" hidden id="menu-toggle">
+<button type="button" id="reader-menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="reader-menu-panel">메뉴 ☰</button>
+<div id="reader-menu-panel" inert aria-hidden="true">
+<a href="/">홈</a>
+<a href="posts/히터-전기요금.html">히터 전기요금</a>
+<a href="posts/가습기-방식-비교.html">가습기 방식 비교</a>
+<a href="posts/가습기-물때-청소주기.html">가습기 청소 주기</a>
+<a href="posts/겨울밤-듀얼센스-헤드폰.html">겨울밤 듀얼센스·헤드폰</a>
+<a href="#winter-guide">겨울 생활 안내</a>
+</div>
+</nav>
+<main>
+<header>
+<div class="tag">WINTER HOME GUIDE</div>
+<h1>겨울 생활, 히터 요금과 가습기 청소부터</h1>
+<p class="lead">히터 요금은 소비전력과 켜 두는 시간에 따라 달라집니다. 가습기 물은 물통이 커도 매일 갈아야 합니다.</p>
+</header>
+<nav class="routes" aria-label="겨울 생활 핵심 글">
+<a href="posts/히터-전기요금.html">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30V13a3 3 0 0 1 3-3h18a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3Zm5-15v12m5-12v12m5-12v12m4-11h1M13 5V3m6 2V3m6 2V3M12 33v3m16-3v3"/></svg>
+<b>히터를 하루 몇 시간 켜세요?</b><span>소비전력에 따라 두 제품의 한 달 요금이 얼마나 다른지 보세요.</span><strong>전기요금 계산하기</strong></a>
+<a href="posts/가습기-방식-비교.html">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 34V18h26v16H7Zm0-6h26M20 22h.1M14 13c-5-4 5-6 0-10m6 10c-5-4 5-6 0-10m6 10c-5-4 5-6 0-10"/></svg>
+<b>침실에 둘 가습기를 찾으세요?</b><span>초음파·가열·기화·복합식의 소음과 세척 방법을 살피고 한 달 전력량을 견줘 보세요.</span><strong>가습기 네 방식 비교하기</strong></a>
+<a href="posts/가습기-물때-청소주기.html">
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3C16 10 8 17 8 24a12 12 0 0 0 24 0C32 17 24 10 20 3Zm-6 20a7 7 0 0 0 6 7M31 5v8m-4-4h8"/></svg>
+<b>가습기 물이 매일 남나요?</b><span>시간당 가습량으로 하루 분무량을 계산하고 물통과 진동자를 언제 닦을지 확인하세요.</span><strong>하루 분무량과 청소 주기 보기</strong></a>
+</nav>
+<p class="note">위 글에는 쿠팡 파트너스 제휴 링크가 포함돼 있습니다. 링크를 통해 구매하면 일정액의 수수료를 받습니다. 글에 표시한 가격은 2026-12-18 확인 당시의 기록입니다.</p>
+<section id="winter-guide">
+<h2>히터를 바꾸면 전기요금이 줄까요?</h2>
+<p>PTC 온풍기와 컨벡션 히터가 둘 다 2,000W로 같은 시간 작동하면 전력량은 같습니다. 차이는 데워지는 속도와 소음, 난방 범위에서 납니다. 고지서에 찍힌 평소 사용량을 알면 <a href="posts/히터-전기요금.html#calc">히터를 켰을 때 늘어날 금액</a>도 비교할 수 있습니다.</p>
+<h2>가습기 물통은 얼마나 커야 할까요?</h2>
+<p>8L를 담아도 남은 물은 매일 버립니다. 우선 <a href="posts/가습기-물때-청소주기.html#mist">하루에 쓸 분무량</a>을 계산해 보세요. 다음으로 물통 입구에 손이 닿는지, 젖은 부품을 꺼낼 수 있는지 살펴봅니다.</p>
+<p>초음파식은 물통과 진동자를 이틀마다 닦고 주 1회 분무구까지 살핍니다. 이 과정이 부담스럽다면 <a href="posts/가습기-방식-비교.html#ways">다른 방식의 세척 부담과 필터 비용</a>도 함께 비교하세요.</p>
+</section>
+</main>
+<footer><span>© 2024 ILSANG-LOG.SHOP</span><a href="posts/겨울밤-듀얼센스-헤드폰.html">겨울밤 듀얼센스·헤드폰</a></footer>
 <script data-bpaas-reader-menu="true">
 document.addEventListener('DOMContentLoaded',()=>{
  const toggle=document.getElementById('reader-menu-toggle'),check=document.getElementById('menu-toggle'),panel=document.getElementById('reader-menu-panel');
