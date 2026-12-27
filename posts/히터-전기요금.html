@@ -15,7 +15,7 @@
  <meta property="og:title" content="히터 전기요금 계산기 — 소비전력·시간만 넣으면 늘어나는 요금">
  <meta property="og:description" content="히터 소비전력과 하루 사용 시간, 평소 사용량을 넣으면 고지서에서 늘어날 금액을 계산합니다. 2,000W를 하루 3시간 켜면 평소 300kWh 집은 약 61,150원이 늘어납니다.">
  <meta property="og:url" content="https://ilsang-log.shop/posts/히터-전기요금.html">
- <meta property="og:image" content="https://ilsang-log.shop/og-image.png">
+ 
 
  <!-- Twitter Card -->
  <meta name="twitter:card" content="summary">
@@ -87,82 +87,7 @@
  color: var(--accent);
  }
 
- /* Hamburger Menu Trigger */
- .q-btn-upbm-btn {
- display: none;
- }
-
- .q-btn-upbm-icon {
- cursor: pointer;
- padding: 8px;
- z-index: 1002;
- position: relative;
- }
-
- .q-btn-upbm-icon-line {
- display: block;
- width: 24px;
- height: 1px;
- background: var(--secondary);
- margin: 6px 0;
- transition: var(--transition);
- }
-
- /* Overlay Menu */
- .t-ico-intz-overlay {
- position: fixed;
- top: 0;
- right: -100%;
- width: 100%;
- height: 100vh;
- background: var(--primary);
- z-index: 1001;
- display: flex;
- flex-direction: column;
- justify-content: center;
- align-items: center;
- transition: var(--transition);
- }
-
- .q-btn-upbm-btn:checked ~ .t-ico-intz-overlay {
- right: 0;
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(1) {
- transform: translateY(7px) rotate(45deg);
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(2) {
- opacity: 0;
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(3) {
- transform: translateY(-7px) rotate(-45deg);
- }
-
- .t-ico-intz-links {
- list-style: none;
- text-align: center;
- }
-
- .t-ico-intz-links li {
- margin: 24px 0;
- }
-
- .t-ico-intz-links a {
- font-size: 1.8rem;
- color: var(--secondary);
- text-decoration: none;
- font-weight: 300;
- transition: var(--transition);
- letter-spacing: 0.05em;
- }
-
- .t-ico-intz-links a:hover {
- color: var(--accent);
- padding-left: 8px;
- }
-
+ .t-ico-intz-container{background:#171717;color:#fafafa;padding:10px 16px}.t-ico-intz-container a{color:#fafafa;display:inline-flex;align-items:center;min-height:44px}.t-ico-intz-container a:last-child{font-size:1rem;text-underline-offset:4px}h2[id]{scroll-margin-top:5rem}
  /* Full Screen Hero Section */
  .x-btn-75zw {
  min-height: 100vh;
@@ -538,17 +463,15 @@
  </style>
 
  <!-- Structured Data -->
- <script type="application/ld+json">
-{
+ <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://ilsang-log.shop/#webpage",
+  "@id": "https://ilsang-log.shop/posts/히터-전기요금.html#webpage",
   "url": "https://ilsang-log.shop/posts/히터-전기요금.html",
   "name": "히터 전기요금 계산기 — 소비전력·시간만 넣으면 늘어나는 요금",
   "description": "히터 소비전력과 하루 사용 시간, 평소 사용량을 넣으면 고지서에서 늘어날 금액을 계산합니다. 2,000W를 하루 3시간 켜면 평소 300kWh 집은 약 61,150원이 늘어납니다.",
   "inLanguage": "ko"
-}
-</script>
+}</script>
 <style data-bpaas-reader-menu="true">
 #reader-menu-toggle{border:0;background:transparent;color:inherit;font:inherit}
 #essential-rules,#checklist-section,#packing-section{scroll-margin-top:120px}
@@ -562,24 +485,11 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 </style></head>
 <body>
 
- <!-- CSS-only Hamburger & Fixed Nav Bar -->
+ 
  <nav class="t-ico-intz-container n-hero-o562" role="navigation" aria-label="메인 네비게이션">
  <a href="/" class="t-hero-8sip">ILSANG<span>.LOG</span></a>
  
- <input type="checkbox" id="menu-toggle" class="q-btn-upbm-btn">
- <button type="button" id="reader-menu-toggle" class="q-btn-upbm-icon" aria-label="메뉴 열기" aria-expanded="false" aria-controls="reader-menu-panel">
- <span class="q-btn-upbm-icon-line"></span>
- <span class="q-btn-upbm-icon-line"></span>
- <span class="q-btn-upbm-icon-line"></span>
- </button>
-
- <div class="t-ico-intz-overlay" id="reader-menu-panel" inert aria-hidden="true">
- <ul class="t-ico-intz-links">
- <li><a href="/">HOME</a></li>
- <li><a href="/">HOME</a></li>
- </ul>
- </div>
- </nav>
+ <a href="#calc">요금 계산기</a></nav>
 
  <!-- Full Screen Hero / Masthead Section -->
  <header class="x-btn-75zw" role="banner">

@@ -14,7 +14,7 @@
  <meta property="og:title" content="겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법">
  <meta property="og:description" content="PC에서 듀얼센스를 무선으로 쓰면 햅틱이 빠지는 이유와, 어댑터 하나로 패드 햅틱·적응형 트리거와 LDAC 헤드폰을 동시에 쓰는 조건을 일상 기록으로 정리했습니다.">
  <meta property="og:url" content="https://ilsang-log.shop/posts/겨울밤-듀얼센스-헤드폰.html">
- <meta property="og:image" content="https://ilsang-log.shop/og-image.png">
+ 
 
  <!-- Twitter Card -->
  <meta name="twitter:card" content="summary">
@@ -86,82 +86,7 @@
  color: var(--accent);
  }
 
- /* Hamburger Menu Trigger */
- .q-btn-upbm-btn {
- display: none;
- }
-
- .q-btn-upbm-icon {
- cursor: pointer;
- padding: 8px;
- z-index: 1002;
- position: relative;
- }
-
- .q-btn-upbm-icon-line {
- display: block;
- width: 24px;
- height: 1px;
- background: var(--secondary);
- margin: 6px 0;
- transition: var(--transition);
- }
-
- /* Overlay Menu */
- .t-ico-intz-overlay {
- position: fixed;
- top: 0;
- right: -100%;
- width: 100%;
- height: 100vh;
- background: var(--primary);
- z-index: 1001;
- display: flex;
- flex-direction: column;
- justify-content: center;
- align-items: center;
- transition: var(--transition);
- }
-
- .q-btn-upbm-btn:checked ~ .t-ico-intz-overlay {
- right: 0;
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(1) {
- transform: translateY(7px) rotate(45deg);
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(2) {
- opacity: 0;
- }
-
- .q-btn-upbm-btn:checked ~ .q-btn-upbm-icon .q-btn-upbm-icon-line:nth-child(3) {
- transform: translateY(-7px) rotate(-45deg);
- }
-
- .t-ico-intz-links {
- list-style: none;
- text-align: center;
- }
-
- .t-ico-intz-links li {
- margin: 24px 0;
- }
-
- .t-ico-intz-links a {
- font-size: 1.8rem;
- color: var(--secondary);
- text-decoration: none;
- font-weight: 300;
- transition: var(--transition);
- letter-spacing: 0.05em;
- }
-
- .t-ico-intz-links a:hover {
- color: var(--accent);
- padding-left: 8px;
- }
-
+ .t-ico-intz-container{background:#171717;color:#fafafa;padding:10px 16px}.t-ico-intz-container a{color:#fafafa;display:inline-flex;align-items:center;min-height:44px}.t-ico-intz-container a:last-child{font-size:1rem;text-underline-offset:4px}h2[id]{scroll-margin-top:5rem}
  /* Full Screen Hero Section */
  .x-btn-75zw {
  min-height: 100vh;
@@ -537,17 +462,15 @@
  </style>
 
  <!-- Structured Data -->
- <script type="application/ld+json">
-{
+ <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": "https://ilsang-log.shop/#webpage",
-  "url": "https://ilsang-log.shop/posts/히터-전기요금.html",
-  "name": "히터 종류보다 전기요금을 정하는 건 따로 있습니다 — 소비전력입니다",
-  "description": "히터 방식별 전기요금은 소비전력과 사용시간으로 계산합니다. 누진 구간별 청구 증가분과 후기 표본을 정리합니다.",
+  "@id": "https://ilsang-log.shop/posts/겨울밤-듀얼센스-헤드폰.html#webpage",
+  "url": "https://ilsang-log.shop/posts/겨울밤-듀얼센스-헤드폰.html",
+  "name": "겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법",
+  "description": "PC에서 듀얼센스를 무선으로 쓰면 햅틱이 빠지는 이유와, 어댑터 하나로 패드 햅틱·적응형 트리거와 LDAC 헤드폰을 동시에 쓰는 조건을 일상 기록으로 정리했습니다.",
   "inLanguage": "ko"
-}
-</script>
+}</script>
 <style data-bpaas-reader-menu="true">
 #reader-menu-toggle{border:0;background:transparent;color:inherit;font:inherit}
 #essential-rules,#checklist-section,#packing-section{scroll-margin-top:120px}
@@ -561,34 +484,21 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 </style></head>
 <body>
 
- <!-- CSS-only Hamburger & Fixed Nav Bar -->
+ 
  <nav class="t-ico-intz-container n-hero-o562" role="navigation" aria-label="메인 네비게이션">
  <a href="/" class="t-hero-8sip">ILSANG<span>.LOG</span></a>
  
- <input type="checkbox" id="menu-toggle" class="q-btn-upbm-btn">
- <button type="button" id="reader-menu-toggle" class="q-btn-upbm-icon" aria-label="메뉴 열기" aria-expanded="false" aria-controls="reader-menu-panel">
- <span class="q-btn-upbm-icon-line"></span>
- <span class="q-btn-upbm-icon-line"></span>
- <span class="q-btn-upbm-icon-line"></span>
- </button>
-
- <div class="t-ico-intz-overlay" id="reader-menu-panel" inert aria-hidden="true">
- <ul class="t-ico-intz-links">
- <li><a href="/">HOME</a></li>
- <li><a href="/">HOME</a></li>
- </ul>
- </div>
- </nav>
+ <a href="#audio-check">연결 확인</a></nav>
 
  <!-- Full Screen Hero / Masthead Section -->
  <header class="x-btn-75zw" role="banner">
- <div class="x-btn-75zw-meta">HOME APPLIANCE GUIDE</div>
+ <div class="x-btn-75zw-meta">PC 게임 · 오디오</div>
  <div class="x-btn-75zw-title-container">
  
  <div class="x-btn-75zw-underline"></div>
  </div>
  <p class="x-btn-75zw-description">
- 히터 종류보다 소비전력과 사용시간이 전기요금을 정합니다. 누진 구간별 청구 증가분을 계산해 정리했습니다.
+ PC에서 패드 버튼은 잘 눌리는데 게임 속 진동이 약해졌나요? 소리를 들을 기기와 햅틱을 보낼 기기를 나눠서 확인해 보세요.
  </p>
  </header>
 
@@ -597,7 +507,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <h1>겨울밤, 듀얼센스 햅틱이랑 LDAC 헤드폰 소리를 같이 듣는 법</h1>
 <p>이 글은 이 사이트 운영자가 개발한 co-Link의 제품 소개를 포함합니다. 남의 사용 후기를 모아 쓴 글이 아니라, 만든 사람이 조건과 단점을 적어둔 기록입니다.</p>
 <p>겨울밤에 히터 틀어놓고 게임할 때 제일 거슬리는 건 소리입니다. 스피커로 틀면 옆방까지 가고, 헤드폰을 끼면 패드 햅틱이 빠집니다. 듀얼센스를 PC에 블루투스로 그냥 연결하면 입력은 되는데 파형 햅틱과 적응형 트리거, 패드 스피커가 빠지는 경우가 많습니다. co-Link는 블루투스 어댑터 하나를 Windows 기본 스택 대신 직접 맡아서, 듀얼센스 무선 햅틱·적응형 트리거·패드 스피커와 LDAC·aptX 헤드폰을 같은 어댑터로 동시에 쓰게 하는 Windows용 프로그램입니다. 동글을 개조할 필요는 없습니다.</p>
-<h2>왜 무선으로 연결하면 햅틱만 빠지나요?</h2>
+<h2 id="audio-check">왜 무선으로 연결하면 햅틱만 빠지나요?</h2>
 <p>Windows 기본 블루투스 스택은 듀얼센스를 일반 게임패드로만 다룹니다. 그래서 게임이 보내는 파형 햅틱과 트리거 신호가 패드까지 닿지 않습니다. 유선이면 되는 기능이 무선에서만 빠지는 이유가 이것입니다. 햅틱이 없는 게임에서는 게임 소리로 가상 햅틱을 만들어 주는 기능도 있습니다.</p>
 <h2>헤드폰까지 같이 쓰면 뭐가 달라지나요?</h2>
 <table><tr><th>구분</th><th>기본 연결</th><th>co-Link</th></tr>
